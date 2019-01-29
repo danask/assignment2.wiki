@@ -4,8 +4,8 @@
 -	Ankit Chutani as DBA and programmer
 -	Twinklepreet Kaur as programmer
 
-### R & R
-**main role for each object: **
+## R & R
+** main role for each object: **
            administrator/user manager (Daniel)
            movie database administrator (Ankit)
            general user (Twinkle)
