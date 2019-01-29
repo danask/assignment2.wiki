@@ -1,4 +1,4 @@
-##	Team members with roles
+##	Team members
 
 -	Seongku (Daniel) Ahn as scrum master and programmer
 -	Ankit Chutani as DBA and programmer
