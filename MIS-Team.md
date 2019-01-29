@@ -6,13 +6,13 @@
 
 ## R & R
 
-**main role for each object:**
+* **main role for each object:**
            - administrator/user manager (Daniel)
            - movie database administrator (Ankit)
            - general user (Twinkle)
-**documentation and printing:** everybody
-**meeting room management and meeting minutes:** everybody
-**development of components: **
+* **documentation and printing:** everybody
+* **meeting room management and meeting minutes:** everybody
+* **development of components: **
  	- framework, menu, UX/UI design (Daniel)
  	- login/user registration (Twinkle)
  	- update movies: movie data with SQL (Ankit)
