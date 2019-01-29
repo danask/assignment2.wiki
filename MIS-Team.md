@@ -5,10 +5,11 @@
 -	Twinklepreet Kaur as programmer
 
 ## R & R
-** main role for each object: **
-           administrator/user manager (Daniel)
-           movie database administrator (Ankit)
-           general user (Twinkle)
+
+**main role for each object:**
+           - administrator/user manager (Daniel)
+           - movie database administrator (Ankit)
+           - general user (Twinkle)
 **documentation and printing:** everybody
 **meeting room management and meeting minutes:** everybody
 **development of components: **
