@@ -12,7 +12,7 @@
            - general user (Twinkle)
 * **documentation and printing:** everybody
 * **meeting room management and meeting minutes:** everybody
-* **development of components: **
+* **development of components:**
  	- framework, menu, UX/UI design (Daniel)
  	- login/user registration (Twinkle)
  	- update movies: movie data with SQL (Ankit)
